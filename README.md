@@ -1,8 +1,8 @@
-# Portfolio Studenta
+# Portfolio Mobile
 
-Aplikacja mobilna napisana w React Native (Expo). Pokazuje moje portfolio: profil,
-listę projektów, szczegóły wybranego projektu oraz kontakt. Projekt zaliczeniowy
-z przedmiotu Programowanie mobilne na iOS.
+Aplikacja mobilna z moim portfolio napisana w React Native (Expo): profil, lista projektów,
+szczegóły wybranego projektu oraz kontakt. Projekt zaliczeniowy z przedmiotu Programowanie
+mobilne na iOS.
 
 ## Funkcjonalności
 
@@ -24,25 +24,25 @@ z przedmiotu Programowanie mobilne na iOS.
 - AsyncStorage
 - Context API
 
-## Jak uruchomić
+## Uruchomienie
 
 Do uruchomienia potrzebny jest Node.js (wersja 22 lub nowsza) oraz telefon
 z zainstalowaną aplikacją Expo Go.
 
-1. Zainstaluj zależności:
+1. Instalacja zależności:
 
 ```
 npm install
 ```
 
-2. Uruchom projekt:
+2. Uruchomienie projektu:
 
 ```
 npx expo start
 ```
 
-3. Zeskanuj kod QR z terminala. Na Androidzie robisz to z poziomu Expo Go,
-   na iPhonie zwykłym aparatem.
+3. Kod QR wyświetlony w terminalu należy zeskanować: na Androidzie w aplikacji Expo Go,
+   na iPhonie aparatem.
 
 Telefon i komputer muszą być w tej samej sieci Wi-Fi.
 
